@@ -1,0 +1,23 @@
+-------------------------------------------------------------------------------
+Test set: com.ulp.AbonadoTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 1, Errors: 1, Skipped: 0, Time elapsed: 30.26 s <<< FAILURE! -- in com.ulp.AbonadoTest
+com.ulp.AbonadoTest.testDelay -- Time elapsed: 30.05 s <<< ERROR!
+org.junit.runners.model.TestTimedOutException: test timed out after 30000 milliseconds
+	at java.base/java.lang.Thread.sleepNanos0(Native Method)
+	at java.base/java.lang.Thread.sleepNanos(Thread.java:496)
+	at java.base/java.lang.Thread.sleep(Thread.java:527)
+	at com.ulp.Abonado.delay(Abonado.java:31)
+	at com.ulp.AbonadoTest.testDelay(AbonadoTest.java:89)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+
+com.ulp.AbonadoTest.testValidarPsw -- Time elapsed: 0.037 s <<< FAILURE!
+java.lang.AssertionError
+	at org.junit.Assert.fail(Assert.java:87)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at org.junit.Assert.assertTrue(Assert.java:53)
+	at com.ulp.AbonadoTest.testValidarPsw(AbonadoTest.java:58)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+
